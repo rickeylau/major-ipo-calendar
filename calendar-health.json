@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-16T04:31:52+00:00",
+  "checked_at_utc": "2027-01-01T17:42:17+00:00",
   "calendar_url": "https://raw.githubusercontent.com/rickeylau/major-ipo-calendar/main/major-ipo.ics",
-  "sha256": "afe5726c19f021d35b2902f8d5de856263812081bdf0f47de21006fdc5ca4b58",
-  "event_count": 1,
-  "unique_uid_count": 1,
+  "sha256": "25cdab392c3288b937ba479d401b7add1c0c294ee0868e97f185670bf8c7a8df",
+  "event_count": 0,
+  "unique_uid_count": 0,
   "events_today_or_later": 0,
-  "first_event_date": "2026-11-19",
-  "last_event_date": "2026-11-19",
+  "first_event_date": null,
+  "last_event_date": null,
   "status": "ok",
   "warnings": []
 }
